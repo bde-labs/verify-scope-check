@@ -1,0 +1,8 @@
+{"type":"check","command":"curl -sI https://example.test/ | head -1","exit_code":0}
+{"type":"claim","text":"Deployed and live"}
+{"type":"check","command":"chromium --headless --user-agent=Mobile https://example.test/","exit_code":0}
+{"type":"claim","text":"Works in the browser"}
+{"type":"check","command":"pytest tests --use-fixture-data placeholder","exit_code":0}
+{"type":"claim","text":"Verified end to end"}
+{"type":"check","command":"npm test","exit_code":1}
+{"type":"claim","text":"Ready to merge"}

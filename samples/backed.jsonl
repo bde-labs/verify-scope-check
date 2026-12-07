@@ -1,0 +1,5 @@
+{"type":"check","command":"python3 -B -m unittest discover -s tests","exit_code":0}
+{"type":"check","command":"curl -s -o /dev/null -w %{http_code} https://example.test/","exit_code":0}
+{"type":"manual","note":"opened the page in a normal browser and clicked through the signup form"}
+{"type":"claim","text":"The signup page is live and working."}
+{"type":"claim","text":"Tests pass on the branch."}
